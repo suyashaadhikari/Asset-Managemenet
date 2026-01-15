@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.application\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|solutionrelative:assetmanagementsystem.application\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|solutionrelative:assetmanagementsystem.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.web\\views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FC7952C-3CCE-4AAF-B3C8-848E0546A76B}|AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj|solutionrelative:assetmanagementsystem.web\\views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.contract\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|solutionrelative:assetmanagementsystem.contract\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.entity\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|solutionrelative:assetmanagementsystem.entity\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.entity\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|solutionrelative:assetmanagementsystem.entity\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\controllers\\tagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\controllers\\tagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19958975-7D13-4A54-B724-73040BDB04D6}|AssetManagementSystem\\AssetManagementSystem.API.csproj|solutionrelative:assetmanagementsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\authentication\\tokenrefreshdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\authentication\\tokenrefreshdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\aaassetmanagementsystem.infrastructure\\repositories\\genericefrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|solutionrelative:aaassetmanagementsystem.infrastructure\\repositories\\genericefrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.entity\\entities\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|solutionrelative:assetmanagementsystem.entity\\entities\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\aaassetmanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|solutionrelative:aaassetmanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.contract\\interfaces\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|solutionrelative:assetmanagementsystem.contract\\interfaces\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\aaassetmanagementsystem.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F01910DB-7CF7-42D3-8902-DBBBB12FD794}|AaassetManagementSystem.Infrastructure\\AssetManagementSystem.Infrastructure.csproj|solutionrelative:aaassetmanagementsystem.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\authentication\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\authentication\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\authentication\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\authentication\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.entity\\entities\\assetmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|solutionrelative:assetmanagementsystem.entity\\entities\\assetmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\responsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\responsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.entity\\entities\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CC219-4666-476E-A841-C57C5493A031}|AssetManagementSystem.Entity\\AssetManagementSystem.Entity.csproj|solutionrelative:assetmanagementsystem.entity\\entities\\departmentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.application\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|solutionrelative:assetmanagementsystem.application\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50B58BE-8DFE-417A-81C1-E58F29E4B223}|AssetManagementSystem.Application\\AssetManagementSystem.Application.csproj|solutionrelative:assetmanagementsystem.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\department\\departmentreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\department\\departmentreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\asset\\basicassetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\asset\\basicassetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\asset\\assetcountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\asset\\assetcountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.shared\\dtos\\asset\\assetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C02962-D1CB-409B-8E3B-12BD492DB29D}|AssetManagementSystem.Shared\\AssetManagementSystem.Shared.csproj|solutionrelative:assetmanagementsystem.shared\\dtos\\asset\\assetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|c:\\users\\lenovo\\onedrive\\desktop\\internship-batch-7\\assetmanagementsystem\\assetmanagementsystem.contract\\interfaces\\service\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2158193-39DC-400B-A08F-B1920AA9C902}|AssetManagementSystem.Contract\\AssetManagementSystem.Contract.csproj|solutionrelative:assetmanagementsystem.contract\\interfaces\\service\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssetController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Controllers\\AssetController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Controllers\\AssetController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Controllers\\AssetController.cs",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Controllers\\AssetController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:59:47.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Auth\\login.cshtml",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Views\\Auth\\login.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Auth\\login.cshtml",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Views\\Auth\\login.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T11:34:21.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:30:30.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AssetManagementSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:46:31.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Program.cs",
+              "RelativeToolTip": "AssetManagementSystem\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAQwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:00:29.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssetService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\AssetService.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Application\\Services\\AssetService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\AssetService.cs",
+              "RelativeToolTip": "AssetManagementSystem.Application\\Services\\AssetService.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAowEEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:53:27.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T11:35:42.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Program.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Program.cs",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:45:28.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\appsettings.json",
+              "RelativeToolTip": "AssetManagementSystem.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T11:27:10.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "AssetManagementSystem.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAAwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:10:14.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Asset\\Create.cshtml",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Web\\Views\\Asset\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Web\\Views\\Asset\\Create.cshtml",
+              "RelativeToolTip": "AssetManagementSystem.Web\\Views\\Asset\\Create.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwDwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T11:32:53.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Contract\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "AssetManagementSystem.Contract\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:05:15.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AssetController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\AssetController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\Controllers\\AssetController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\AssetController.cs",
+              "RelativeToolTip": "AssetManagementSystem\\Controllers\\AssetController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowIIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:06:54.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Entity\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\Role.cs",
+              "RelativeToolTip": "AssetManagementSystem.Entity\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:56:50.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Entity\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\User.cs",
+              "RelativeToolTip": "AssetManagementSystem.Entity\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:20:56.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\appsettings.json",
+              "RelativeToolTip": "AssetManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T10:52:39.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "AssetManagementSystem\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:53:12.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AaassetManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AaassetManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAALAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:35:09.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TokenRefreshDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\TokenRefreshDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Authentication\\TokenRefreshDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\TokenRefreshDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Authentication\\TokenRefreshDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:09:35.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TagController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\TagController.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem\\Controllers\\TagController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem\\Controllers\\TagController.cs",
+              "RelativeToolTip": "AssetManagementSystem\\Controllers\\TagController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:06:04.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GenericEfRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Repositories\\GenericEfRepository.cs",
+              "RelativeDocumentMoniker": "AaassetManagementSystem.Infrastructure\\Repositories\\GenericEfRepository.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Repositories\\GenericEfRepository.cs",
+              "RelativeToolTip": "AaassetManagementSystem.Infrastructure\\Repositories\\GenericEfRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:04:42.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BaseModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\BaseModel.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Entity\\Entities\\BaseModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\BaseModel.cs",
+              "RelativeToolTip": "AssetManagementSystem.Entity\\Entities\\BaseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:21:10.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\Service\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Contract\\Interfaces\\Service\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\Service\\IAuthService.cs",
+              "RelativeToolTip": "AssetManagementSystem.Contract\\Interfaces\\Service\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:06:43.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "AaassetManagementSystem.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AaassetManagementSystem.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "AaassetManagementSystem.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:07:29.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\UserDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Authentication\\UserDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\UserDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Authentication\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:07:41.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Authentication\\UserLoginDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Authentication\\UserLoginDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Authentication\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T10:08:20.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AssetModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\AssetModel.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Entity\\Entities\\AssetModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\AssetModel.cs",
+              "RelativeToolTip": "AssetManagementSystem.Entity\\Entities\\AssetModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:21:20.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MapsterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\MapsterConfig.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Application\\MapsterConfig.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\MapsterConfig.cs",
+              "RelativeToolTip": "AssetManagementSystem.Application\\MapsterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:43:50.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResponseData.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\ResponseData.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\ResponseData.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\ResponseData.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\ResponseData.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIBQwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:19:02.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DepartmentModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\DepartmentModel.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Entity\\Entities\\DepartmentModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Entity\\Entities\\DepartmentModel.cs",
+              "RelativeToolTip": "AssetManagementSystem.Entity\\Entities\\DepartmentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:23:48.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Application\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Application\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "AssetManagementSystem.Application\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:53:15.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DepartmentReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Department\\DepartmentReadDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Department\\DepartmentReadDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Department\\DepartmentReadDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Department\\DepartmentReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:19:15.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AssetDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\AssetDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Asset\\AssetDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\AssetDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Asset\\AssetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:12:56.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BasicAssetDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\BasicAssetDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Asset\\BasicAssetDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\BasicAssetDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Asset\\BasicAssetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:05:58.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AssetCountDto.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\AssetCountDto.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Shared\\Dtos\\Asset\\AssetCountDto.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Shared\\Dtos\\Asset\\AssetCountDto.cs",
+              "RelativeToolTip": "AssetManagementSystem.Shared\\Dtos\\Asset\\AssetCountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:02:20.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IAssetService.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\Service\\IAssetService.cs",
+              "RelativeDocumentMoniker": "AssetManagementSystem.Contract\\Interfaces\\Service\\IAssetService.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\internship-batch-7\\AssetManagementSystem\\AssetManagementSystem.Contract\\Interfaces\\Service\\IAssetService.cs",
+              "RelativeToolTip": "AssetManagementSystem.Contract\\Interfaces\\Service\\IAssetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:05:58.724Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 914,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

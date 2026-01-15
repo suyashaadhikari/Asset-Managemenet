@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>AssetManagementSystem.Entity</id>
+    <version>1.0.0</version>
+    <authors>AssetManagementSystem.Entity</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="55144b02d8d21ef4b3e32dfaca9d0b7f515dfd93" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="AssetManagementSystem.Shared" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="ClosedXML" version="0.105.0" exclude="Build,Analyzers" />
+        <dependency id="Mapster" version="7.4.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Authentication.JwtBearer" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Identity" version="2.3.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Identity.EntityFrameworkCore" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.4" exclude="Build,Analyzers" />
+        <dependency id="System.IdentityModel.Tokens.Jwt" version="8.14.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Entity.dll" target="lib\net9.0\AssetManagementSystem.Entity.dll" />
+  </files>
+</package>

@@ -1,0 +1,13 @@
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\bin\Debug\net9.0\AssetManagementSystem.Shared.deps.json
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\bin\Debug\net9.0\AssetManagementSystem.Shared.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\bin\Debug\net9.0\AssetManagementSystem.Shared.pdb
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.csproj.AssemblyReference.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.AssemblyInfoInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.AssemblyInfo.cs
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.sourcelink.json
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\refint\AssetManagementSystem.Shared.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\AssetManagementSystem.Shared.pdb
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Shared\obj\Debug\net9.0\ref\AssetManagementSystem.Shared.dll

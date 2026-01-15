@@ -1,0 +1,16 @@
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Entity.deps.json
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Entity.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Entity.pdb
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Shared.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\bin\Debug\net9.0\AssetManagementSystem.Shared.pdb
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.csproj.AssemblyReference.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.AssemblyInfoInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.AssemblyInfo.cs
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.sourcelink.json
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetMan.17BE0F44.Up2Date
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\refint\AssetManagementSystem.Entity.dll
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\AssetManagementSystem.Entity.pdb
+C:\Users\lenovo\OneDrive\Desktop\internship-batch-7\AssetManagementSystem\AssetManagementSystem.Entity\obj\Debug\net9.0\ref\AssetManagementSystem.Entity.dll

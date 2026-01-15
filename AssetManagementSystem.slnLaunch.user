@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AssetManagementSystem\\AssetManagementSystem.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AssetManagementSystem.Web\\AssetManagementSystem.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
